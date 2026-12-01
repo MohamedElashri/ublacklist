@@ -2,8 +2,8 @@
 # Title: uBlacklist combined list
 # Homepage: https://github.com/MohamedElashri/MohamedElashri/ublacklist
 # Description: My personal filters of uBlacklist
-# Version: 2026-11-01 01:01:33
-# Total count: 19832
+# Version: 2026-12-01 01:15:40
+# Total count: 19810
 
 *://*.001553.cn/*
 *://*.003zuqiu.com/*
@@ -1864,7 +1864,6 @@
 *://*.baozhiku.com/*
 *://*.bar-edge.buzz/*
 *://*.bar-stools-plus.com/*
-*://*.barber-klipp.com/*
 *://*.barcode.so/*
 *://*.bare.club/*
 *://*.bargcoz.cn/*
@@ -5490,7 +5489,6 @@
 *://*.daimazxw.com/*
 *://*.daixieessay.com/*
 *://*.daiyun787.cn/*
-*://*.daka111.cn/*
 *://*.dakashoutu.com/*
 *://*.dalianxinke.cn/*
 *://*.dalircw.com/*
@@ -5982,7 +5980,6 @@
 *://*.edianyun.com/*
 *://*.editcode.net/*
 *://*.edithllp.cn/*
-*://*.edition-eltern.com/*
 *://*.edkdq3q.cn/*
 *://*.edoghaitao.com/*
 *://*.eds555.com/*
@@ -7297,7 +7294,6 @@
 *://*.homopathic.buzz/*
 *://*.honfleurhill.buzz/*
 *://*.hongkonginstyle.buzz/*
-*://*.hongniuxinxi.com/*
 *://*.hongshuit.com/*
 *://*.hongxitech.com/*
 *://*.hongyejs.com/*
@@ -11914,7 +11910,6 @@
 *://*.mnykexv.cn/*
 *://*.mo-dmp.buzz/*
 *://*.mo.linux-terminal.com/*
-*://*.mo08.biz/*
 *://*.moaera.com/*
 *://*.mobile2day.com/*
 *://*.mobileminecraft.com.br/*
@@ -12090,7 +12085,6 @@
 *://*.mykidq.com/*
 *://*.mylifeblog.cn/*
 *://*.mylovesy.com/*
-*://*.mymac.info/*
 *://*.mymediadownloadsthirtytwo.com/*
 *://*.mymediasearchnowthree.com/*
 *://*.mymyjtf.com/*
@@ -12783,7 +12777,6 @@
 *://*.pin.it/*
 *://*.pinimg.com/**://*.yelp.com/*
 *://*.pinkiyy.com/*
-*://*.pinkypink.org/*
 *://*.pinokio.computer/*
 *://*.pinonplaza.buzz/*
 *://*.pinpaici.com/*
@@ -15255,7 +15248,6 @@
 *://*.secure.downloadfp.com/*
 *://*.seduced.ai/*
 *://*.seek.art/*
-*://*.sefyc.com/*
 *://*.segmentfault.com/*
 *://*.segmind.com/*
 *://*.seinan-sousai.jp/*
@@ -15358,7 +15350,6 @@
 *://*.shosjj.com/*
 *://*.shoubar.cn/*
 *://*.shoucangzx.com/*
-*://*.shoujide.com/*
 *://*.shoujifbb.com/*
 *://*.shoujishu.com/*
 *://*.shoulu6.com/*
@@ -18099,7 +18090,6 @@
 *://369.bi/*
 *://3g.163.com/*
 *://3g.china.com/*
-*://4000571780.com/*
 *://45.207.61.193/*
 *://47.242.32.226/*
 *://62.234.115.194/*
@@ -18148,7 +18138,6 @@
 *://ask.zol.com.cn/*
 *://askcodez.com/*
 *://athosparc.ro/*
-*://auditioneasterhelm.com/*
 *://awesomeopensource.com/*
 *://baijiahao.baidu.com/*
 *://baike.baidu.com/tashuo/*
@@ -18199,7 +18188,6 @@
 *://butikdirects.news/*
 *://butiknaklik.si/*
 *://buvette.ro/*
-*://bynss.com/*
 *://c.lanmit.com/*
 *://c.offerprices.news/*
 *://cadouldiferit.ro/*
@@ -18392,7 +18380,6 @@
 *://guide-bests.news/*
 *://guidedelivery.news/*
 *://gyar-friss.news/*
-*://hairunwatertr.com/*
 *://hantenglaw.com/*
 *://hawkeyealaska.news/*
 *://herexjabar.over-blog.com/*
@@ -18921,7 +18908,6 @@
 *://wapiknow.baidu.com/*
 *://wd.znds.com/*
 *://wearonoffers.news/*
-*://web.xingfashuini.com/*
 *://webdevask.com/*
 *://webdevdesigner.com/*
 *://weekly-geekly-es.imtqy.com/*
@@ -18946,11 +18932,9 @@
 *://www.163.com/dy/article/*
 *://www.1984w.com/*
 *://www.1itao.com/*
-*://www.218900.com/*
 *://www.21ic.com/*
 *://www.2265.com/*
 *://www.23cpc.com/*
-*://www.2616.com.cn/*
 *://www.295a.com/*
 *://www.329329.com/*
 *://www.32r.com/*
@@ -19140,7 +19124,6 @@
 *://www.ecig100.com/*
 *://www.edunews.ro/*
 *://www.edureka.co/*
-*://www.eeq8.com/*
 *://www.ejdz.cn/*
 *://www.ekomeso.si/*
 *://www.elekom.si/*
@@ -19301,7 +19284,6 @@
 *://www.ltbmagazinsoul.ro/*
 *://www.lunwentop.net/*
 *://www.lxws.net/*
-*://www.lzbxgmjj.com/*
 *://www.macaodaily.com/*
 *://www.magazinuldan.ro/*
 *://www.mail-qq.com/*
@@ -19323,12 +19305,10 @@
 *://www.miliol.org/*
 *://www.minervaeps.ro/*
 *://www.mintcx.com/*
-*://www.mintwl.com/*
 *://www.ml-servis-velenje.si/*
 *://www.mlook.mobi/*
 *://www.mm-hise.si/*
 *://www.mo-ve.si/*
-*://www.mofish.work/*
 *://www.montrelle.ro/*
 *://www.monume.si/*
 *://www.mscto.com/*
@@ -19410,7 +19390,6 @@
 *://www.psh-hrvaska.si/*
 *://www.puturiapa-hidrogeofor.ro/*
 *://www.q578.com/*
-*://www.qcnsw.com/*
 *://www.qedev.com/*
 *://www.qianchusai.com/*
 *://www.qingtingip.com/*
@@ -19587,7 +19566,6 @@
 *://www.y5.hk/*
 *://www.yeelight.si/*
 *://www.yinyids.com/*
-*://www.yiper.org/*
 *://www.yixinit.com/*
 *://www.yiyisoft.com/*
 *://www.ylfjs.com/*
